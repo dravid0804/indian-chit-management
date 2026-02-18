@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 450px;
+    background: #fff;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2d89ef;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #1b5fc1;
+}
+
+.table-container {
+    max-width: 90%;
+    margin: 40px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #2d89ef;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: #2d89ef;
+    font-weight: 500;
+}
+
+.nav {
+    background: #2d89ef;
+    padding: 12px;
+    color: white;
+    text-align: center;
+}
+
+.nav a {
+    color: white;
+    margin: 0 10px;
+}
+.dashboard {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.chit-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.chit-card:hover {
+    transform: translateY(-5px);
+}
+
+.chit-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.chit-info {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.open-btn {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    background: #2d89ef;
+    color: white;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.open-btn:hover {
+    background: #1b5fc1;
+}
